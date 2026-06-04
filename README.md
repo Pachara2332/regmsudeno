@@ -1,40 +1,71 @@
 # REG MSU Demo
 
-Angular frontend demo inspired by the REG MSU registration page reference.
+Angular frontend demo for a Mahasarakham University registration service page.
 
-## Run
+## Requirements
+
+- Node.js LTS, or Docker Desktop
+- npm is included with Node.js
+
+## Run Locally
+
+Install dependencies:
 
 ```bash
 npm install
+```
+
+Start the Angular dev server:
+
+```bash
 npm start
 ```
 
-Open `http://localhost:4200`.
+Open:
+
+```text
+http://localhost:4200
+```
 
 ## Run With Docker Compose
+
+Use this option when you want the project to run the same way on another machine without worrying about Node versions.
+
+Build and start:
 
 ```bash
 docker compose up --build
 ```
 
-Open `http://localhost:8080`.
+Open:
 
-Stop the container:
+```text
+http://localhost:8080
+```
+
+Stop:
 
 ```bash
 docker compose down
 ```
 
-## UX/UI direction
+## Build
 
-- Keep the original MSU registration identity: yellow registration accents, dark utility bar, official header, and Thai-first content.
-- Reduce visual repetition by turning calendar links into scannable cards with badges and descriptions.
-- Add quick actions for common student tasks.
-- Add search and responsive navigation for mobile users.
-- Keep UX review notes visible in the demo so stakeholders can discuss what to improve next.
+```bash
+npm run build
+```
 
-## Assets
+The production build is generated in:
 
-- Header banner used by the app: `public/assets/img/Screenshot 2026-06-04 153050.png`
-- Previous generated PNG draft: `public/assets/img/reg-msu-banner.png`
-- SVG fallback/source draft: `public/assets/img/reg-msu-banner.svg`
+```text
+dist/regmsudemo/browser
+```
+
+## Project Notes
+
+- Main app shell: `src/app/app.*`
+- Home page component: `src/app/components/home-page`
+- Resource tabs component: `src/app/components/resource-tabs`
+- Login page component: `src/app/components/login-page`
+- Registration page component: `src/app/components/registration-page`
+- Header banner: `public/assets/img/Screenshot 2026-06-04 153050.png`
