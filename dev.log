@@ -1,0 +1,331 @@
+
+> regmsudemo@0.0.0 start
+> ng serve --port 4200
+
+Node.js version v25.2.1 detected.
+Prior to version 27, odd numbered Node.js versions will not enter LTS status and should not be used for production. For more information, please see https://nodejs.org/en/about/previous-releases/.
+> Building...
+√ Building...
+Initial chunk files | Names         |  Raw size
+main.js             | main          |  59.83 kB | 
+styles.css          | styles        | 481 bytes | 
+
+                    | Initial total |  60.31 kB
+
+Application bundle generation complete. [1.339 seconds] - 2026-06-04T08:01:42.047Z
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m4200[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 60.19 kB | 
+
+Application bundle generation complete. [0.340 seconds] - 2026-06-04T08:04:21.391Z
+
+Component update sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 60.99 kB | 
+
+Application bundle generation complete. [0.239 seconds] - 2026-06-04T08:07:45.275Z
+
+Component update sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 61.45 kB | 
+
+Application bundle generation complete. [0.249 seconds] - 2026-06-04T08:09:50.592Z
+
+Component update sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 61.51 kB | 
+
+Application bundle generation complete. [0.179 seconds] - 2026-06-04T08:11:14.632Z
+
+Component update sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 61.26 kB | 
+
+Application bundle generation complete. [0.174 seconds] - 2026-06-04T08:12:11.402Z
+
+Component update sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 61.25 kB | 
+
+Application bundle generation complete. [0.229 seconds] - 2026-06-04T08:13:25.352Z
+
+Component update sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 53.83 kB | 
+
+Application bundle generation complete. [0.161 seconds] - 2026-06-04T08:17:09.758Z
+
+Page reload sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 53.90 kB | 
+
+Application bundle generation complete. [0.149 seconds] - 2026-06-04T08:18:25.287Z
+
+Component update sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          |  53.90 kB | 
+styles.css          | styles        | 481 bytes | 
+
+                    | Initial total |  54.38 kB
+
+Application bundle generation complete. [0.003 seconds] - 2026-06-04T08:22:00.119Z
+
+Page reload sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          |  53.90 kB | 
+styles.css          | styles        | 481 bytes | 
+
+                    | Initial total |  54.38 kB
+
+Application bundle generation complete. [0.002 seconds] - 2026-06-04T08:22:06.431Z
+
+Page reload sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          |  53.90 kB | 
+styles.css          | styles        | 481 bytes | 
+
+                    | Initial total |  54.38 kB
+
+Application bundle generation complete. [0.002 seconds] - 2026-06-04T08:22:23.508Z
+
+Page reload sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          |  53.90 kB | 
+styles.css          | styles        | 481 bytes | 
+
+                    | Initial total |  54.38 kB
+
+Application bundle generation complete. [0.002 seconds] - 2026-06-04T08:22:38.527Z
+
+Page reload sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          |  53.90 kB | 
+styles.css          | styles        | 481 bytes | 
+
+                    | Initial total |  54.38 kB
+
+Application bundle generation complete. [0.004 seconds] - 2026-06-04T08:29:00.495Z
+
+Page reload sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 53.90 kB | 
+
+Application bundle generation complete. [0.124 seconds] - 2026-06-04T08:29:10.519Z
+
+Component update sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 53.94 kB | 
+
+Application bundle generation complete. [0.157 seconds] - 2026-06-04T08:33:19.177Z
+
+Page reload sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Application bundle generation failed. [0.233 seconds] - 2026-06-04T08:37:50.854Z
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'reviewCards' does not exist on type 'App'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.html:100:22:
+[37m      100 │         @for (card of [32mreviewCards[37m; track card.title) {
+          ╵                       [32m~~~~~~~~~~~[0m
+
+  Error occurs in the template of component App.
+
+    src/app/app.ts:22:15:
+[37m      22 │   templateUrl: [32m'./app.html'[37m,
+         ╵                [32m~~~~~~~~~~~~[0m
+
+
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          |  65.73 kB | 
+styles.css          | styles        | 481 bytes | 
+
+                    | Initial total |  66.21 kB
+
+Application bundle generation complete. [0.202 seconds] - 2026-06-04T08:38:42.988Z
+
+Page reload sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 73.99 kB | 
+
+Application bundle generation complete. [0.277 seconds] - 2026-06-04T08:39:29.189Z
+
+Component update sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 74.91 kB | 
+
+Application bundle generation complete. [0.200 seconds] - 2026-06-04T08:39:43.084Z
+
+Component update sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 74.91 kB | 
+
+Application bundle generation complete. [0.205 seconds] - 2026-06-04T08:40:19.632Z
+
+Page reload sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 74.29 kB | 
+
+Application bundle generation complete. [0.189 seconds] - 2026-06-04T08:43:28.690Z
+
+Component update sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 75.70 kB | 
+
+Application bundle generation complete. [0.212 seconds] - 2026-06-04T08:43:53.938Z
+
+Component update sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 76.03 kB | 
+
+Application bundle generation complete. [0.203 seconds] - 2026-06-04T08:44:05.521Z
+
+Component update sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 76.27 kB | 
+
+Application bundle generation complete. [0.253 seconds] - 2026-06-04T09:00:03.206Z
+
+Component update sent to client(s).
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Application bundle generation failed. [0.251 seconds] - 2026-06-04T09:04:42.855Z
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './components/login-page/login-page' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.ts:3:35:
+[37m      3 │ ...t { LoginPageComponent } from [32m'./components/login-page/login-page'[37m;
+        ╵                                  [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './components/registration-page/registration-page' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.ts:4:42:
+[37m      4 │ ...omponent } from [32m'./components/registration-page/registration-page'[37m;
+        ╵                    [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG1010: 'imports' must be an array of components, directives, pipes, or NgModules.
+  Value could not be determined statically.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.ts:17:31:
+[37m      17 │ ...s: [HomePageComponent, [32mLoginPageComponent[37m, RegistrationPageComp...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+  Unknown reference.
+
+    src/app/app.ts:17:31:
+[37m      17 │ ...s: [HomePageComponent, [32mLoginPageComponent[37m, RegistrationPageComp...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG1010: 'imports' must be an array of components, directives, pipes, or NgModules.
+  Value could not be determined statically.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.ts:17:51:
+[37m      17 │ ...HomePageComponent, LoginPageComponent, [32mRegistrationPageComponent[37m],
+         ╵                                           [32m~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Unknown reference.
+
+    src/app/app.ts:17:51:
+[37m      17 │ ...HomePageComponent, LoginPageComponent, [32mRegistrationPageComponent[37m],
+         ╵                                           [32m~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '../resource-tabs/resource-tabs' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/components/home-page/home-page.ts:2:38:
+[37m      2 │ ...rt { ResourceTabsComponent } from [32m'../resource-tabs/resource-tabs'[37m;
+        ╵                                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG2008: Could not find template file './home-page.html'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/components/home-page/home-page.ts:17:15:
+[37m      17 │   templateUrl: [32m'./home-page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "./components/login-page/login-page"[0m
+
+    src/app/app.ts:4:35:
+[37m      4 │ ...t { LoginPageComponent } from [32m'./components/login-page/login-page'[37m;
+        ╵                                  [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "./components/registration-page/registration-page"[0m
+
+    src/app/app.ts:5:42:
+[37m      5 │ ...omponent } from [32m'./components/registration-page/registration-page'[37m;
+        ╵                    [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "../resource-tabs/resource-tabs"[0m
+
+    src/app/components/home-page/home-page.ts:3:38:
+[37m      3 │ ...rt { ResourceTabsComponent } from [32m'../resource-tabs/resource-tabs'[37m;
+        ╵                                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+> Changes detected. Rebuilding...
+√ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          |  83.29 kB | 
+styles.css          | styles        | 481 bytes | 
+
+                    | Initial total |  83.77 kB
+
+Application bundle generation complete. [0.356 seconds] - 2026-06-04T09:05:36.515Z
+
+Page reload sent to client(s).

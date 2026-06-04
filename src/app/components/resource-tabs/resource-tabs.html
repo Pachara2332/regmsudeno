@@ -1,0 +1,15 @@
+<section class="tabs" aria-label="หมวดข้อมูล">
+  @for (tab of tabs; track tab.id) {
+    <button type="button" [class.active]="activeTab() === tab.id" (click)="activeTab.set(tab.id)">
+      {{ tab.label }}
+    </button>
+  }
+</section>
+
+<section class="resource-list" [class.green-list]="activeTone() === 'green'" id="calendar" aria-label="รายการเอกสารและบริการ">
+  @for (item of activeItems(); track item) {
+    <a class="resource-button" href="#">
+      <strong>{{ item }}</strong>
+    </a>
+  }
+</section>

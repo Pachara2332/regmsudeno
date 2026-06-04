@@ -1,0 +1,34 @@
+<section class="notice-card" aria-label="ประกาศข่าวสาร">
+  <div class="notice-marquee">
+    <a href="#">msu wisdom เรียนได้ทุกที่ ทุกเวลา ทุกช่วงวัย เก็บหน่วยกิตได้ตลอดชีวิต</a>
+  </div>
+</section>
+
+<section class="quick-actions" aria-label="ทางลัด">
+  @for (action of quickActions; track action.number) {
+    <a [href]="action.href" (click)="onQuickAction(action)">
+      <span>{{ action.number }}</span>
+      <strong>{{ action.label }}</strong>
+      <small>{{ action.detail }}</small>
+    </a>
+  }
+</section>
+
+<app-resource-tabs />
+
+<section class="announcement" aria-label="ประกาศยื่นเรียนซ้ำ">
+  <div class="announcement-header">
+    <div>
+      <p>ข่าวประชาสัมพันธ์</p>
+      <h2>การยื่นเรียนซ้ำ/เรียนแทนรายวิชาศึกษาทั่วไป</h2>
+    </div>
+    <span>ด่วนมาก</span>
+  </div>
+  <p>
+    ดาวน์โหลดเอกสารคำร้อง กรอกข้อมูล และส่งเอกสารให้สำนักศึกษาทั่วไป จากนั้นติดตามผลผ่านระบบคำร้องออนไลน์
+  </p>
+  <div class="announcement-actions">
+    <a href="#">ดาวน์โหลดคำร้อง</a>
+    <a href="#">ตรวจสอบสถานะ</a>
+  </div>
+</section>

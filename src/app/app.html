@@ -1,0 +1,61 @@
+<header class="site-header" id="home" aria-label="มหาวิทยาลัยมหาสารคาม ระบบบริการการศึกษา">
+  <img src="/assets/img/Screenshot%202026-06-04%20153050.png" alt="REG MSU ระบบบริการการศึกษา มหาวิทยาลัยมหาสารคาม" />
+  <div class="sr-only">
+    <h1>REG MSU</h1>
+    <p>ระบบบริการการศึกษา กองทะเบียนและประมวลผล มหาวิทยาลัยมหาสารคาม</p>
+  </div>
+</header>
+
+<nav class="utility-bar" aria-label="เครื่องมือหน้าเว็บ">
+  <button class="menu-toggle" type="button" [attr.aria-expanded]="isMenuOpen()" aria-controls="site-menu" (click)="toggleMenu()">
+    <span aria-hidden="true"></span>
+    เมนู
+  </button>
+
+  <label class="field language-field">
+    <span>ภาษา</span>
+    <select aria-label="เลือกภาษา">
+      <option>ภาษาไทย</option>
+      <option>English</option>
+      <option>中文</option>
+    </select>
+  </label>
+
+  <label class="field search-field">
+    <span>ค้นหา</span>
+    <input type="search" placeholder="ค้นหาปฏิทิน ตารางเรียน คำร้อง" />
+  </label>
+
+  <a class="login-button" href="#login" (click)="navigate('login')">เข้าสู่ระบบ</a>
+</nav>
+
+<main class="page-shell">
+  <aside class="side-nav" id="site-menu" [class.open]="isMenuOpen()" aria-label="เมนูหลัก">
+    @for (item of menuItems; track item.label) {
+      <a
+        [class.active]="item.page ? currentPage() === item.page : item.active && currentPage() === 'home'"
+        [href]="item.href"
+        (click)="item.page && navigate(item.page)"
+      >{{ item.label }}</a>
+    }
+  </aside>
+
+  <section class="content-area">
+    @if (currentPage() === 'home') {
+      <app-home-page (navigatePage)="navigate($event)" />
+    }
+
+    @if (currentPage() === 'login') {
+      <app-login-page />
+    }
+
+    @if (currentPage() === 'registration') {
+      <app-registration-page />
+    }
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>ติดต่อ: กองทะเบียนและประมวลผล มหาวิทยาลัยมหาสารคาม</p>
+  <p>Demo frontend redesign built with Angular</p>
+</footer>
